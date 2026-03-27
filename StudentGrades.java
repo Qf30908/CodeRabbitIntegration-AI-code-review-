@@ -20,19 +20,21 @@ public class StudentGrades {
 
     public static double calculateAverage(int[] grades) {
         int sum = 0;
-        for (int i = 0; i < grades.length - 1; i++) {
+        for (int i = 0; i < grades.length; i++) {
             sum += grades[i];
         }
-        return sum / grades.length;
+        return (double) sum / grades.length;
     }
 
     public static int findMax(int[] grades) {
-        int max = 0; 
+        int max = grades[0]; 
         for (int i = 0; i < grades.length; i++) {
-            if (grades[i] < max) { 
+            if (grades[i] > max) { 
                 max = grades[i];
             }
         }
+
+        
         return max;
     }
 }
